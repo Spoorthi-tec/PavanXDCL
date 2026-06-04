@@ -1,0 +1,189 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-color:#050816;
+    color:white;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 60px;
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    font-size:40px;
+    font-weight:bold;
+    color:#7c3aed;
+}
+
+.logo span{
+    color:#00c8ff;
+}
+
+.nav-btn{
+    text-decoration:none;
+    color:#7c3aed;
+    border:1px solid #7c3aed;
+    padding:10px 25px;
+    border-radius:20px;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.badge{
+    display:inline-block;
+    color:#00c8ff;
+    border:1px solid #00c8ff;
+    border-radius:25px;
+    padding:10px 25px;
+    margin-bottom:30px;
+}
+
+.title{
+    font-size:90px;
+    line-height:1.1;
+}
+
+.purple{
+    display:block;
+    color:#7c3aed;
+}
+
+.outline{
+    display:block;
+    color:#00c8ff;
+}
+
+.description{
+    max-width:800px;
+    margin:40px auto;
+    color:#b0b0b0;
+    line-height:1.8;
+    font-size:20px;
+}
+
+.main-btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#8b5cf6;
+    color:white;
+    padding:20px 50px;
+    border-radius:10px;
+    margin-top:20px;
+}
+
+.sub-text{
+    margin-top:20px;
+    color:#888;
+}
+
+.stats{
+    width:80%;
+    margin:60px auto;
+    display:flex;
+    justify-content:space-around;
+    background:#0b1020;
+    border-radius:15px;
+    padding:40px;
+}
+
+.stat-card{
+    text-align:center;
+}
+
+.stat-card h2{
+    font-size:45px;
+    color:#7c3aed;
+}
+
+.stat-card p{
+    margin-top:10px;
+    color:#999;
+}
+
+.topics{
+    width:80%;
+    margin:80px auto;
+}
+
+.topics h2{
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#999;
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#0b1020;
+    border:1px solid #1f2937;
+    border-radius:12px;
+    padding:25px;
+}
+
+.card span{
+    font-size:30px;
+}
+
+.card h3{
+    margin-top:15px;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#999;
+}
+
+footer{
+    text-align:center;
+    padding:50px;
+    color:#999;
+}
+
+footer span{
+    color:#7c3aed;
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .title{
+        font-size:50px;
+    }
+
+    .stats{
+        flex-direction:column;
+        gap:30px;
+    }
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    .topics{
+        width:90%;
+    }
+}
